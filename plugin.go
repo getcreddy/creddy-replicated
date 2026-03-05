@@ -133,7 +133,7 @@ func (p *ReplicatedPlugin) GetCredential(ctx context.Context, req *sdk.Credentia
 	return &sdk.Credential{
 		Value:      token,
 		ExpiresAt:  expiresAt,
-		ExternalID: tokenID,
+		Credential: tokenID,
 		Metadata: map[string]string{
 			"token_name": tokenName,
 			"app_id":     appID,
